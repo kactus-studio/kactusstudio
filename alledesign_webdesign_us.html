@@ -31,6 +31,13 @@
 
 <body data-spy="scroll" data-target=".site-nav-target" data-offset="200">
 
+        <script>
+      if (window.location.pathname.endsWith('.html')) {
+        var cleanUrl = window.location.pathname.replace('.html', '');
+        window.history.replaceState(null, '', cleanUrl);
+      }
+      </script>
+
   <nav class="unslate_co--site-mobile-menu">
     <div class="close-wrap d-flex">
       <a href="#" class="d-flex ml-auto js-menu-toggle">
